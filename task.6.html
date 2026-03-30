@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        "./app.js";
+    </script>
+</head>
+<body>
+    <script>
+  //1-> Slice method()//
+  let phone = "9392593918";
+
+  let masked = phone.slice(-5).padStart(phone.length, "*");
+  console.log(masked);
+  
+  let Phone = "9392593918";
+  let Masked = Phone.slice(6).padEnd(Phone.length,"*");
+  console.log(Masked);
+</script>
+
+<script>
+  //2-> substring method()//
+  let tExt = "Ajay Kumar";
+  let rEsuLt = tExt.substring(0,5);
+  console.log(rEsuLt);
+
+  let TEXT = "AjayKumar";
+  let RESULT = TEXT.substring(4,9);
+  console.log(RESULT);
+</script>
+
+<script>
+  //3-> substr()//
+  let NAme = "Ajay Java";
+  let ResulT = NAme.substr(5);
+  console.log(ResulT);
+</script>
+
+<script>
+  //4-> replace method()//
+  let A = "ajay kumar";
+  let B = A.replace(/kumar/i,"yadav");
+  console.log(B);
+</script>
+
+<script>
+  //5-> replaceAll method()//
+  let C = "ajay ajay ajay";
+  let D = C.replaceAll("ajay","kumar");
+  console.log(D);
+</script>
+
+<script>
+  //6-> toUpperCase method()//
+  let F = "ajay kumar";
+  let G = F.toUpperCase();
+  console.log(G);
+</script>
+
+<script>
+  //7-> toLowerCase method()//
+  let f = "AJAY KUMAR";
+  let g = f.toLowerCase();
+  console.log(g);
+</script>
+
+<script>
+  //8-> concat method()//
+  let c = "ajay";
+  let v = c.concat(" ","kumar");
+  console.log(v);
+</script>
+
+<script>
+  //9-> trim method()//
+  let M = "  Ajay Kumar  ";
+  let N = M.trim();
+  console.log(N);
+</script>
+
+<script>
+  //10-> trimStart()//
+  let m = "   Ajay Kumar  ";
+  let n = m.trimStart();
+  console.log(n);
+</script>
+
+<script> 
+  //11-> trimEnd method()//
+  let k = "   Ajay Kumar  ";
+  let o = k.trimEnd();
+  console.log(o); // ✅ fixed
+</script>
+
+<script>
+  //12-> padStart method()//
+  let y = "9392593918";
+  console.log(y.padStart(15,"*"));
+</script>
+
+<script>
+  //13-> padEnd method()//
+  let Y = "9392593918";
+  console.log(Y.padEnd(15,"*"));
+</script>
+
+<script>
+  //14-> charAt method()//
+  let l = "ajay kumar";
+  console.log(l.charAt(2));
+  console.log(l.charAt(5));
+  console.log(l.charAt(8));
+</script>
+
+<script>
+  //15-> split method()//
+  let u = "ajay kumar";
+  let U = u.split("");
+  console.log(U);
+</script>
+</body>
+</html>
